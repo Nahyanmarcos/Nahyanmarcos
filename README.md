@@ -71,6 +71,14 @@ Estou sempre em busca de novos aprendizados e oportunidades para evoluir profiss
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
 />
+<img 
+    align="left" 
+    alt="Git" 
+    title="Git"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://avatars.githubusercontent.com/u/18133?s=280&v=4" 
+/>
 
 <br/>
 <br/>
