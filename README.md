@@ -1,6 +1,6 @@
 # 🧑🏾‍💻 Nahyan Marcos
 
-**`Desenvolvedor FullStack`**
+**`Desenvolvedor em formação`**
 
 Olá! Me chamo Nahyan Marcos Silva Braz, sou estudante e entusiasta da área de tecnologia e desenvolvimento de software.
 
