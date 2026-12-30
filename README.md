@@ -11,6 +11,20 @@ Tenho grande interesse pela área de tecnologia, especialmente pelo desenvolvime
 Estou sempre em busca de novos aprendizados e oportunidades para evoluir profissionalmente na área de tecnologia.
 <p align="left">
 
+    ## 👨‍💻 Sobre mim
+
+Sou recém-formado em **Análise e Desenvolvimento de Sistemas** e no **Ensino Médio**, apaixonado por tecnologia e desenvolvimento web. Gosto de transformar ideias em projetos funcionais, trabalhando tanto na lógica quanto na interface.
+
+🎨 **Interface:** criação de layouts modernos, responsivos e com identidade visual própria.
+
+💻 **Desenvolvimento:** criação de sites e aplicações web utilizando HTML, CSS e JavaScript.
+
+🧩 **Projetos:** gosto de desenvolver funcionalidades interativas e colocar ideias em prática por meio de projetos próprios.
+
+📚 **Aprendizado:** estou sempre buscando novos conhecimentos e aprimorando minhas habilidades em programação.
+
+🚀 **Objetivo:** continuar evoluindo como desenvolvedor e conquistar uma oportunidade profissional na área de tecnologia.
+
 ---
 
 ### 🤖 Linguagens e Tecnologias
