@@ -2,18 +2,16 @@
 
 **`Desenvolvedor em formação`**
 
-Olá! Me chamo Nahyan Marcos Silva Braz, sou estudante e entusiasta da área de tecnologia e desenvolvimento de software.
+## 👨‍💻 Sobre mim
 
-Atualmente, estou cursando o Ensino Médio na E.E. Maria Carolina Campos, com formação em Informática e conhecimentos básicos em Pacote Office. Também estou cursando Análise e Desenvolvimento de Sistemas pela Proz Educação.
+Olá! Sou **Nahyan Marcos Silva Braz**, recém-formado em **Análise e Desenvolvimento de Sistemas** pela Proz Educação e no Ensino Médio pela EE Maria Carolina Campos.
 
-Tenho grande interesse pela área de tecnologia, especialmente pelo desenvolvimento de sistemas e programação. Atualmente, venho desenvolvendo projetos práticos e publicando-os no GitHub, buscando aprimorar meus conhecimentos, explorar novas ferramentas e colocar em prática o que aprendo durante meus estudos.
+Sou entusiasta da tecnologia e do desenvolvimento de software, especialmente da criação de sistemas e aplicações web. Gosto de transformar ideias em projetos funcionais, trabalhando tanto na lógica quanto na interface, sempre buscando unir **usabilidade, organização e identidade visual**.
 
-Estou sempre em busca de novos aprendizados e oportunidades para evoluir profissionalmente na área de tecnologia.
-<p align="left">
+Atualmente, desenvolvo projetos práticos utilizando tecnologias como **HTML, CSS e JavaScript**, que compartilho no meu GitHub como forma de aplicar meus conhecimentos, explorar novas ferramentas e evoluir como desenvolvedor.
 
-    ## 👨‍💻 Sobre mim
+🚀 Estou em busca de novos desafios e da minha primeira oportunidade profissional na área de tecnologia, com muita vontade de aprender, contribuir e crescer profissionalmente.
 
-Sou recém-formado em **Análise e Desenvolvimento de Sistemas** e no **Ensino Médio**, apaixonado por tecnologia e desenvolvimento web. Gosto de transformar ideias em projetos funcionais, trabalhando tanto na lógica quanto na interface.
 
 🎨 **Interface:** criação de layouts modernos, responsivos e com identidade visual própria.
 
