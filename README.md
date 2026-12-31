@@ -45,17 +45,6 @@ Atualmente, desenvolvo projetos práticos utilizando tecnologias como **HTML, CS
 
 ---
 
-## 📊 GitHub em números
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Nahyanmarcos&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nahyanmarcos&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nahyanmarcos&theme=tokyonight"/>
-
-</div>
 
 ## 📊 GitHub em números
 
