@@ -65,15 +65,6 @@ Site institucional para academia, com identidade visual moderna, navegação int
 
 ---
 
-### 🛒 [Supermercado Preço Bom](https://nahyanmarcos.github.io/Supermercado-Preco-Bom/)
-Projeto de site para supermercado, com apresentação de produtos, ofertas e interface responsiva.
-
-**Tecnologias:** HTML5 • CSS3 • JavaScript
-
-[🌐 Acessar projeto](https://nahyanmarcos.github.io/Supermercado-Preco-Bom/) | [📂 Repositório](https://github.com/Nahyanmarcos/Supermercado-Preco-Bom)
-
----
-
 ### 📸 [Portfólio Fotográfico — Guilherme Eduardo](https://nahyanmarcos.github.io/Port-folio-Guilherme-Eduardo/)
 Portfólio fotográfico demonstrativo, desenvolvido para apresentar ensaios, trabalhos e informações de contato.
 
