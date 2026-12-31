@@ -26,7 +26,7 @@ Atualmente, desenvolvo projetos práticos utilizando tecnologias como **HTML, CS
 ---
 
 ## 🛠️ Tecnologias e ferramentas
-<br></br>
+
 ### 💻 Desenvolvimento Web
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -45,6 +45,43 @@ Atualmente, desenvolvo projetos práticos utilizando tecnologias como **HTML, CS
 
 ---
 
+## 🚀 Projetos em destaque
+
+### 🥣 [Roots Açaí](https://nahyanmarcos.github.io/loja-acai-roots/)
+Loja virtual de açaí com carrinho interativo, recursos de acessibilidade e interface responsiva.
+
+**Tecnologias:** HTML5 • CSS3 • JavaScript
+
+[🌐 Acessar projeto](https://nahyanmarcos.github.io/loja-acai-roots/) | [📂 Repositório](https://github.com/Nahyanmarcos/loja-acai-roots)
+
+---
+
+### 🏋️ [Academia PowerFit](https://nahyanmarcos.github.io/academia-powerfit/)
+Site institucional para academia, com identidade visual moderna, navegação intuitiva e layout responsivo.
+
+**Tecnologias:** HTML5 • CSS3 • JavaScript
+
+[🌐 Acessar projeto](https://nahyanmarcos.github.io/academia-powerfit/) | [📂 Repositório](https://github.com/Nahyanmarcos/academia-powerfit)
+
+---
+
+### 🛒 [Supermercado Preço Bom](https://nahyanmarcos.github.io/Supermercado-Preco-Bom/)
+Projeto de site para supermercado, com apresentação de produtos, ofertas e interface responsiva.
+
+**Tecnologias:** HTML5 • CSS3 • JavaScript
+
+[🌐 Acessar projeto](https://nahyanmarcos.github.io/Supermercado-Preco-Bom/) | [📂 Repositório](https://github.com/Nahyanmarcos/Supermercado-Preco-Bom)
+
+---
+
+### 📸 [Portfólio Fotográfico — Guilherme Eduardo](https://nahyanmarcos.github.io/Port-folio-Guilherme-Eduardo/)
+Portfólio fotográfico demonstrativo, desenvolvido para apresentar ensaios, trabalhos e informações de contato.
+
+**Tecnologias:** HTML5 • CSS3 • JavaScript
+
+[🌐 Acessar projeto](https://nahyanmarcos.github.io/Port-folio-Guilherme-Eduardo/) | [📂 Repositório](https://github.com/Nahyanmarcos/Port-folio-Guilherme-Eduardo)
+
+<br></br>
 
 ## 📊 GitHub em números
 
