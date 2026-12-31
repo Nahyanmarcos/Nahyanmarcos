@@ -61,7 +61,7 @@ Loja virtual de açaí com carrinho interativo, recursos de acessibilidade e int
 <a href="https://github.com/Nahyanmarcos/loja-acai-roots">〈〉 Ver código-fonte</a> · <a href="https://nahyanmarcos.github.io/loja-acai-roots/">⌂ Abrir aplicativo</a>
 </td>
 <td width="50%" align="center">
-<img src="COLE_AQUI_O_LINK_DA_IMAGEM_2" width="100%" alt="Academia PowerFit"/>
+<img src="https://github.com/Nahyanmarcos/academia-powerfit/blob/main/screenshots/home.png?raw=true" width="100%" alt="Academia PowerFit"/>
 
 ### 🏋️ 02 / Academia PowerFit
 
@@ -73,17 +73,6 @@ Site institucional para academia, com identidade visual moderna e layout respons
 </td>
 </tr>
 <tr>
-<td width="50%" align="center">
-<img src="COLE_AQUI_O_LINK_DA_IMAGEM_3" width="100%" alt="Supermercado Preço Bom"/>
-
-### 🛒 03 / Supermercado Preço Bom
-
-Site para supermercado com apresentação de produtos, ofertas e interface responsiva.
-
-**HTML • CSS • JavaScript**
-
-<a href="https://github.com/Nahyanmarcos/Supermercado-Preco-Bom">〈〉 Ver código-fonte</a> · <a href="https://nahyanmarcos.github.io/Supermercado-Preco-Bom/">⌂ Abrir aplicativo</a>
-</td>
 <td width="50%" align="center">
 <img src="COLE_AQUI_O_LINK_DA_IMAGEM_4" width="100%" alt="Portfólio Fotográfico"/>
 
