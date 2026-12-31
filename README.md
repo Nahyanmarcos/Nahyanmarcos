@@ -50,7 +50,7 @@ Atualmente, desenvolvo projetos práticos utilizando tecnologias como **HTML, CS
 <table>
 <tr>
 <td width="50%" align="center">
-<img src="COLE_AQUI_O_LINK_DA_IMAGEM_1" width="100%" alt="Roots Açaí"/>
+<img src="https://github.com/Nahyanmarcos/loja-acai-roots/blob/main/screenshots/Home.png?raw=true" width="100%" alt="Roots Açaí"/>
 
 ### 🥣 01 / Roots Açaí
 
