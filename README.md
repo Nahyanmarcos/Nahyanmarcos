@@ -8,7 +8,6 @@ Olá! Sou **Nahyan Marcos Silva Braz**, recém-formado em **Análise e Desenvolv
 
 Sou entusiasta da tecnologia e do desenvolvimento de software, especialmente da criação de sistemas e aplicações web. Gosto de transformar ideias em projetos funcionais, trabalhando tanto na lógica quanto na interface, sempre buscando unir **usabilidade, organização e identidade visual**.
 
-Atualmente, desenvolvo projetos práticos utilizando tecnologias como **HTML, CSS e JavaScript**, que compartilho no meu GitHub como forma de aplicar meus conhecimentos, explorar novas ferramentas e evoluir como desenvolvedor.
 
 🚀 Estou em busca de novos desafios e da minha primeira oportunidade profissional na área de tecnologia, com muita vontade de aprender, contribuir e crescer profissionalmente.
 
