@@ -45,32 +45,58 @@ Atualmente, desenvolvo projetos práticos utilizando tecnologias como **HTML, CS
 
 ---
 
-## 🚀 Projetos em destaque
+## 📂 Projetos em destaque
 
-### 🥣 [Roots Açaí](https://nahyanmarcos.github.io/loja-acai-roots/)
+<table>
+<tr>
+<td width="50%" align="center">
+<img src="COLE_AQUI_O_LINK_DA_IMAGEM_1" width="100%" alt="Roots Açaí"/>
+
+### 🥣 01 / Roots Açaí
+
 Loja virtual de açaí com carrinho interativo, recursos de acessibilidade e interface responsiva.
 
-**Tecnologias:** HTML5 • CSS3 • JavaScript
+**HTML • CSS • JavaScript**
 
-[🌐 Acessar projeto](https://nahyanmarcos.github.io/loja-acai-roots/) | [📂 Repositório](https://github.com/Nahyanmarcos/loja-acai-roots)
+<a href="https://github.com/Nahyanmarcos/loja-acai-roots">〈〉 Ver código-fonte</a> · <a href="https://nahyanmarcos.github.io/loja-acai-roots/">⌂ Abrir aplicativo</a>
+</td>
+<td width="50%" align="center">
+<img src="COLE_AQUI_O_LINK_DA_IMAGEM_2" width="100%" alt="Academia PowerFit"/>
 
----
+### 🏋️ 02 / Academia PowerFit
 
-### 🏋️ [Academia PowerFit](https://nahyanmarcos.github.io/academia-powerfit/)
-Site institucional para academia, com identidade visual moderna, navegação intuitiva e layout responsivo.
+Site institucional para academia, com identidade visual moderna e layout responsivo.
 
-**Tecnologias:** HTML5 • CSS3 • JavaScript
+**HTML • CSS • JavaScript**
 
-[🌐 Acessar projeto](https://nahyanmarcos.github.io/academia-powerfit/) | [📂 Repositório](https://github.com/Nahyanmarcos/academia-powerfit)
+<a href="https://github.com/Nahyanmarcos/academia-powerfit">〈〉 Ver código-fonte</a> · <a href="https://nahyanmarcos.github.io/academia-powerfit/">⌂ Abrir aplicativo</a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+<img src="COLE_AQUI_O_LINK_DA_IMAGEM_3" width="100%" alt="Supermercado Preço Bom"/>
 
----
+### 🛒 03 / Supermercado Preço Bom
 
-### 📸 [Portfólio Fotográfico — Guilherme Eduardo](https://nahyanmarcos.github.io/Port-folio-Guilherme-Eduardo/)
-Portfólio fotográfico demonstrativo, desenvolvido para apresentar ensaios, trabalhos e informações de contato.
+Site para supermercado com apresentação de produtos, ofertas e interface responsiva.
 
-**Tecnologias:** HTML5 • CSS3 • JavaScript
+**HTML • CSS • JavaScript**
 
-[🌐 Acessar projeto](https://nahyanmarcos.github.io/Port-folio-Guilherme-Eduardo/) | [📂 Repositório](https://github.com/Nahyanmarcos/Port-folio-Guilherme-Eduardo)
+<a href="https://github.com/Nahyanmarcos/Supermercado-Preco-Bom">〈〉 Ver código-fonte</a> · <a href="https://nahyanmarcos.github.io/Supermercado-Preco-Bom/">⌂ Abrir aplicativo</a>
+</td>
+<td width="50%" align="center">
+<img src="COLE_AQUI_O_LINK_DA_IMAGEM_4" width="100%" alt="Portfólio Fotográfico"/>
+
+### 📸 04 / Portfólio Fotográfico
+
+Portfólio demonstrativo desenvolvido para apresentar ensaios, trabalhos e informações de contato.
+
+**HTML • CSS • JavaScript**
+
+<a href="https://github.com/Nahyanmarcos/Port-folio-Guilherme-Eduardo">〈〉 Ver código-fonte</a> · <a href="https://nahyanmarcos.github.io/Port-folio-Guilherme-Eduardo/">⌂ Abrir aplicativo</a>
+</td>
+</tr>
+</table>
 
 <br></br>
 
