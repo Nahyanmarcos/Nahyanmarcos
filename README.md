@@ -74,7 +74,7 @@ Site institucional para academia, com identidade visual moderna e layout respons
 </tr>
 <tr>
 <td width="50%" align="center">
-<img src="COLE_AQUI_O_LINK_DA_IMAGEM_4" width="100%" alt="Portfólio Fotográfico"/>
+<img src="https://github.com/Nahyanmarcos/Port-folio-Guilherme-Eduardo/blob/main/screenshots/inicio.png?raw=true" width="100%" alt="Portfólio Fotográfico"/>
 
 ### 📸 04 / Portfólio Fotográfico
 
